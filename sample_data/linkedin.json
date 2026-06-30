@@ -1,0 +1,30 @@
+{
+  "name": "Alice Smith",
+  "headline": "Software Engineer at Google",
+  "emails": ["alice.smith@example.com"],
+  "phones": ["+1-555-0192"],
+  "experience": [
+    {
+      "company": "Google",
+      "title": "Software Engineer II",
+      "start": "2024-01",
+      "end": null,
+      "summary": "Working on GCP services."
+    },
+    {
+      "company": "Meta",
+      "title": "Software Engineering Intern",
+      "start": "2023-05",
+      "end": "2023-08",
+      "summary": "Frontend components development."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "degree": "B.S. in Computer Science",
+      "field": "Computer Science",
+      "end_year": 2023
+    }
+  ]
+}

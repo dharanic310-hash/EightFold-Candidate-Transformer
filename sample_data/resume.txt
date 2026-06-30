@@ -1,0 +1,23 @@
+BOB JONES
+Email: bob.jones@example.com
+Phone: (555) 0143
+Address: Seattle, WA, US
+
+SUMMARY
+Experienced product manager with a background in engineering.
+
+EXPERIENCE
+Microsoft - Senior Product Manager
+2023-01 to Present
+Leading cloud developer platform team.
+
+Amazon - Product Manager
+2021-06 to 2022-12
+Launched new retail features.
+
+EDUCATION
+University of Washington
+B.S. in Electrical Engineering, 2021
+
+SKILLS
+Product Management, Cloud Computing, Python, Agile, SQL

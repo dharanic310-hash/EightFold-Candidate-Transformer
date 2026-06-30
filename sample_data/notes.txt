@@ -1,0 +1,7 @@
+Candidate: Charlie Brown
+Contact: charlie.brown@example.com | 555-9876
+Notes:
+Charlie was referred by Dave. He is currently a Senior Engineer at Netflix. He has about 8 years of experience.
+He worked at Netflix since 2022-03.
+Skills: Java, Spring Boot, Distributed Systems, AWS.
+Country of residence: United States.

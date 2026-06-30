@@ -1,0 +1,28 @@
+[
+  {
+    "applicant": {
+      "fullName": "Alice Smith",
+      "contacts": {
+        "email": "alice.smith@example.com",
+        "tel": "+1 (555) 0192"
+      },
+      "currentJob": {
+        "companyName": "Google LLC",
+        "jobTitle": "SWE II"
+      }
+    }
+  },
+  {
+    "applicant": {
+      "fullName": "Charlie Brown",
+      "contacts": {
+        "email": "charlie.brown@example.com",
+        "tel": "555-9876"
+      },
+      "currentJob": {
+        "companyName": "Netflix",
+        "jobTitle": "Senior Engineer"
+      }
+    }
+  }
+]
